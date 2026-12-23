@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ももいろ日記</title>
+<title>徒然日記</title>
 <meta name="theme-color" content="#f7c8b8">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
@@ -71,7 +71,7 @@ table.cal button.day.sel{background:#f9d9cf;font-weight:700}
 <div class="wrap">
 <header>
 <img src="icon-192.png" alt="">
-<div><h1>ももいろ日記</h1><div class="ver">ver1</div></div>
+<div><h1>徒然日記</h1><div class="ver">ver2</div></div>
 <div id="saved" role="status"></div>
 </header>
 
@@ -294,7 +294,7 @@ $("exportBtn").onclick=()=>{
   const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
   const a=document.createElement("a");
   a.href=URL.createObjectURL(blob);
-  a.download="ももいろ日記-バックアップ-"+todayISO+".json";
+  a.download="徒然日記-バックアップ-"+todayISO+".json";
   a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 };
 $("importBtn").onclick=()=>$("importFile").click();
