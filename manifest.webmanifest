@@ -1,6 +1,6 @@
 {
-  "name": "ももいろ日記",
-  "short_name": "ももいろ日記",
+  "name": "徒然日記",
+  "short_name": "徒然日記",
   "description": "シンプルな日記と予定のアプリ",
   "lang": "ja",
   "start_url": "./",
